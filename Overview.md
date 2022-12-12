@@ -12,16 +12,22 @@ Soultion workflows for different devices of Microsoft
 
 1. Start Windows 7 / 10
 2. Student has to login with it's user account
-3. Klick on the Windows Start icon
+3. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
 
-4. Enter the following command
+![grafik](https://user-images.githubusercontent.com/83334352/207077653-ae869d6c-dd57-4398-804b-20ea8e43b67c.png)
+
+4. Enter the following command:
+
+````
+manage-bde -protectors c: -get
+````
 
 5. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
 
 
-12. **Only if you are sure that the selcetd key belongs to the device go ahead!**
+12. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
 13. Shutdown the device
 14. Press and hold the **Volume Up (F6) key** on your Surface, then **press and release the Power Key** next to the Del key.
 15. When you see the Surface logo appear, release the Volume Up button. The Surface UEFI screen will appear in a few seconds.
