@@ -14,6 +14,12 @@ Soultion workflows for different devices of Microsoft
 2. Student has to login with it's user account
 3. Klick on the Windows Start icon
 
+4. Enter the following command
+
+5. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
+
 
 12. **Only if you are sure that the selcetd key belongs to the device go ahead!**
 13. Shutdown the device
