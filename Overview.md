@@ -59,6 +59,35 @@ _Source: https://learn.microsoft.com/en-us/windows/security/information-protecti
 Soultion workflows for different devices of Lenovo
 
 ### All devices
+**Won't boot from Lernstick USB drive**
+
+1. Start students device with Windows 10 / 11
+2. Student has to login with it's user account
+3. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207077653-ae869d6c-dd57-4398-804b-20ea8e43b67c.png)
+
+4. Enter the following command:
+
+````
+manage-bde -protectors c: -get
+````
+
+5. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
+
+
+12. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
+13. Shutdown the device
+14. Restart and enter BIOS:
+* Model ThinkPad: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
+* Model ThinkCentre: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
+* Model ThinkStation: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
+* Model IdeaPad: Press start button -> Immediately and repeatedly press **F2** or **Fn + F2** key(s)
+* Model Yoga-Serie / G-Serie: Press NOVO-Button
+
+![grafik](https://user-images.githubusercontent.com/83334352/207088582-0b21f9ea-b04c-4ea6-9a2f-10e5db5dcf99.png)
 
 
 
