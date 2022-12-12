@@ -22,21 +22,25 @@ Soultion workflows for different devices of Microsoft
 16. Select page **"Security"**, click in section **"Secure Boot"** the button **"Change configuration"**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207056067-37a84df0-9efc-4e24-9833-a32c949aa05c.png)
+
 Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings
 
 17. Select option **"Microsoft & 3rd-party CA"** and accept with **"OK"**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207056923-03781bfe-9b5e-453b-aa77-3e2e04d14cf7.png)
+
 _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 
 18. Go to **"Exit"** page and restart device
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207057844-cc408286-b0a9-49a4-a98c-9341fb5a6071.png)
+
 _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 
 19. (If BitLocker is active): Enter BitLocker Recovery Key
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207058274-612264b8-bc0a-43ba-a964-f70c8c41446c.png)
+
 _Source: https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-recovery-guide-plan_
 
 
