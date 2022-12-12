@@ -6,7 +6,7 @@ The soultion collection is structured by the devices vendors
 ## Microsoft
 Soultion workflows for different devices of Microsoft
 
-### Surface, Surface Laptop
+### All devices
 
 **Won't boot from Lernstick USB drive**
 
