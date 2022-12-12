@@ -13,28 +13,37 @@ Soultion workflows for different devices of Microsoft
 1. Start Windows 7 / 10
 2. Student has to login with it's user account
 3. Klick on the Windows Start icon
-4. Klick on: "Einstellungen" or "Setting"
 
-![grafik](https://user-images.githubusercontent.com/83334352/207022590-799a56b1-7e38-49b2-984b-f8d9dbe16ac0.png)
-
-5. Type into search field: **BitLocker**
-
-![grafik](https://user-images.githubusercontent.com/83334352/207023015-7c93e791-717b-470a-9b2d-a0b8cce1396a.png)
-
-6. Select the "BitLocker..." option
-7. Check if BitLocker is deactivated or not
-
-![grafik](https://user-images.githubusercontent.com/83334352/207023733-4f9e7be4-e605-4164-a993-3d55048878d2.png)
-
-8. **Only if BitLocker is deactivated go to step 13**
-9. Open on examination your tablet/pc: Microsoft Recovery Key overview -> [Recovery Keys](https://account.microsoft.com/devices/recoverykey)
-10. Student have to login, with the same user account that he/she is using to login onto the computer
-11. Look if you could find a key to the investiagted computer. Save it for further steps (take a Photo etc.)
-
-![grafik](https://user-images.githubusercontent.com/83334352/207024574-5d9f997b-0ac5-454f-a8ac-3e54da152c08.png)
 
 12. **Only if you are sure that the selcetd key belongs to the device go ahead!**
-13. Shutdown the windows
+13. Shutdown the device
+14. Press and hold the Volume Up (F6) key on your Surface, then press and release the Power Key next to the Del key.
+15. When you see the Surface logo appear, release the Volume Up button. The Surface UEFI screen will appear in a few seconds.
+16. Select page "Security", click in section "Secure Boot" the button **"Change configuration"**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207056067-37a84df0-9efc-4e24-9833-a32c949aa05c.png)
+Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings
+
+17. Select option "Microsoft & 3rd-party CA" and accept with "OK"
+
+![grafik](https://user-images.githubusercontent.com/83334352/207056923-03781bfe-9b5e-453b-aa77-3e2e04d14cf7.png)
+_Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
+
+18. Go to "Exit" page and restart device
+
+![grafik](https://user-images.githubusercontent.com/83334352/207057844-cc408286-b0a9-49a4-a98c-9341fb5a6071.png)
+_Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
+
+19. (If BitLocker is active): Enter BitLocker Recovery Key
+
+![grafik](https://user-images.githubusercontent.com/83334352/207058274-612264b8-bc0a-43ba-a964-f70c8c41446c.png)
+_Source: https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-recovery-guide-plan_
+
+
+
+
+
+
 
 
 
