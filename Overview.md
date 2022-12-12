@@ -17,19 +17,19 @@ Soultion workflows for different devices of Microsoft
 
 12. **Only if you are sure that the selcetd key belongs to the device go ahead!**
 13. Shutdown the device
-14. Press and hold the Volume Up (F6) key on your Surface, then press and release the Power Key next to the Del key.
+14. Press and hold the **Volume Up (F6) key** on your Surface, then **press and release the Power Key** next to the Del key.
 15. When you see the Surface logo appear, release the Volume Up button. The Surface UEFI screen will appear in a few seconds.
-16. Select page "Security", click in section "Secure Boot" the button **"Change configuration"**
+16. Select page **"Security"**, click in section **"Secure Boot"** the button **"Change configuration"**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207056067-37a84df0-9efc-4e24-9833-a32c949aa05c.png)
 Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings
 
-17. Select option "Microsoft & 3rd-party CA" and accept with "OK"
+17. Select option **"Microsoft & 3rd-party CA"** and accept with **"OK"**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207056923-03781bfe-9b5e-453b-aa77-3e2e04d14cf7.png)
 _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 
-18. Go to "Exit" page and restart device
+18. Go to **"Exit"** page and restart device
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207057844-cc408286-b0a9-49a4-a98c-9341fb5a6071.png)
 _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
