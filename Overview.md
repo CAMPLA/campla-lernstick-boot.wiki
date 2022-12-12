@@ -10,7 +10,7 @@ Soultion workflows for different devices of Microsoft
 
 **Won't boot from Lernstick USB drive**
 
-1. Start Windows 7 / 10
+1. Start students device with Windows 10 / 11
 2. Student has to login with it's user account
 3. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
 
