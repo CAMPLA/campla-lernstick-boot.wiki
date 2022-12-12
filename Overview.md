@@ -94,6 +94,8 @@ manage-bde -protectors c: -get
 
 * Older Models: Go to page **"Security"**, Select **"Secure Boot"**, Select **"Secure Boot \[Enabled\]"** and klick enter, Select **"Disabled"**, Press **F10 for Save and Exit**
 
+**Important:** This configuration is only temporary after Lernstick use: Enable secure boot again
+
 ![grafik](https://user-images.githubusercontent.com/83334352/207093696-f611ce83-5fea-4d53-b265-bbd3b55bdce0.png)
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207093816-d495c39f-3410-4250-87f6-c882cefc4c42.png)
