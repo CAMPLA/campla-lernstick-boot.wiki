@@ -55,6 +55,11 @@ _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 
 _Source: https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-recovery-guide-plan_
 
+## Lenovo
+Soultion workflows for different devices of Lenovo
+
+### All devices
+
 
 
 
