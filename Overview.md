@@ -80,14 +80,21 @@ manage-bde -protectors c: -get
 
 12. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
 13. Shutdown the device
-14. Restart and enter BIOS:
-* Model ThinkPad: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
-* Model ThinkCentre: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
-* Model ThinkStation: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
+14. Start and enter BIOS:
+* Model ThinkPad/ThinkCentre/ThinkStation: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
 * Model IdeaPad: Press start button -> Immediately and repeatedly press **F2** or **Fn + F2** key(s)
 * Model Yoga-Serie / G-Serie: Press NOVO-Button
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207088582-0b21f9ea-b04c-4ea6-9a2f-10e5db5dcf99.png)
+
+15. Configure BIOS / UEFI
+* Newer Model ThinkPad/ThinkCentre/ThinkStation: Go to page **"Security"**, enable **"Allow Microsoft 3rd party UEFI CA"**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207090157-c0475874-8e64-4b2c-b60a-30312fcca416.png)
+
+* Older Models:
+
+
 
 
 
