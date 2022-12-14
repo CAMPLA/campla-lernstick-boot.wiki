@@ -112,6 +112,10 @@ Soultion workflows for different devices of Asus
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207098868-b4b152bf-acc7-4b94-a468-4f3293aa82a9.png)
 
+## Apple
+Soultion workflows for different devices of Apple
+
+### Devices with M1/M2 CPUs
 
 
 
