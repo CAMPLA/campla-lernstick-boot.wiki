@@ -115,15 +115,28 @@ Soultion workflows for different devices of Asus
 ## Apple
 Soultion workflows for different devices of Apple
 
+### Devices with Intel CPUs and T2-Security Chip
+#### Preparation
+1. Boot into "recovery mode" by pressing and holding keys <kbd>cmd ⌘</kbd> + <kbd>r</kbd> at the startup sound.
+2. Select startup security tool
+![lernstick-recovery](https://user-images.githubusercontent.com/27869375/217533667-5bd99980-9dcd-49a9-9b8b-cbb3413854f6.jpg)
+3. Allow booting **without** security contstraints and **from external** devices
+![lernstick-recovery-t2-boot](https://user-images.githubusercontent.com/27869375/217533968-8c02e0eb-6078-4f64-b4b7-c7728b026839.jpg)
+
+(Further information: https://support.apple.com/de-de/HT208198 )
+
+#### Booting
+1. At the startup sound press and hold <kbd>alt ⌥</kbd>-key
+2. Select Device:
+* select the **2nd orange EFI-drive** from a hybrid-lernstick (created from .ISO with dd or balena-etcher) 
+* or select the **Lernstick-drive** (i.e. stick with data-partition, created by lernstick-drivemanager-application or dlcopy)
+3. When being asked, perform a firmware update allowing to boot this startup media
+* make sure you are connected to wifi/ethernet to be able to make the update!
+* repeat the first two steps
+
+#### Known issues
+* some Broadcom wifi-interfaces don't work yet and need further customizations (BCM4360, BCM4355 SoC, BCM4377b)
+* some integrated touchpads don't work yet and need further customizations 
+
 ### Devices with M1/M2 CPUs
-
-
-
-
-
-
-
-
-
-
-
+Instructions will follow, when customizations for this have left the "experimental" state..
