@@ -2,7 +2,7 @@
 This page is about the Lernstick boot process.
 It describes typical start sequence for standard Windows and Apple devices.
 
-## Boot from a Windows machine
+## Boot a Windows machine
 1. Start your Windows PC and login with your user
 
 2. Plugin the USB flash drive on your USB 3.0 ports
@@ -21,3 +21,13 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 **PC starts now from the Lernstick**
 
+## Boot a macOS machine
+
+1. Power off your device
+2. Hold **Option** or **Alt** key while starting and single click on the start button
+
+![lernstick-start-1-macos](https://user-images.githubusercontent.com/83334352/225865455-44a092ae-cdad-492c-880d-6e856746d37b.png)
+
+3. Select **EFI Boot** on the right
+
+![lernstick-start-2-macos](https://user-images.githubusercontent.com/83334352/225865577-9ebe5ece-15f8-47ff-9208-743b2b129b7d.png)
