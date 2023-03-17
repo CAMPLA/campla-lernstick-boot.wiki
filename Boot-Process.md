@@ -7,7 +7,7 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 2. Plugin the USB flash drive on your USB 3.0 ports
 
-3a. Windows 10: A Explorer window like the one bellow pops up: **Double click on start.bat**
+3. Windows 10: A Explorer window like the one bellow pops up: **Double click on start.bat**
 
 ![lernstick-start-win10](https://user-images.githubusercontent.com/83334352/225841638-eb3bf7dd-5706-4963-af1f-35eb4d9a95cc.png)
 
