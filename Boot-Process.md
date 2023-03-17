@@ -19,5 +19,5 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 ![lernstick-start-3](https://user-images.githubusercontent.com/83334352/225849346-1e524134-14e0-493f-8472-454df4e8f38d.png)
 
-**PC starts now from the Lernstick***
+**PC starts now from the Lernstick**
 
