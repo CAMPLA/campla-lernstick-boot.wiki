@@ -31,3 +31,5 @@ It describes typical start sequence for standard Windows and Apple devices.
 3. Select **EFI Boot** on the right
 
 ![lernstick-start-2-macos](https://user-images.githubusercontent.com/83334352/225865577-9ebe5ece-15f8-47ff-9208-743b2b129b7d.png)
+
+**PC starts now from the Lernstick**
