@@ -32,4 +32,4 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 ![lernstick-start-2-macos](https://user-images.githubusercontent.com/83334352/225865577-9ebe5ece-15f8-47ff-9208-743b2b129b7d.png)
 
-**PC starts now from the Lernstick**
+**Apple device starts now from the Lernstick**
