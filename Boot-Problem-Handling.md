@@ -55,6 +55,9 @@ _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 
 _Source: https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-recovery-guide-plan_
 
+:warning: **In case the Recovery Key is not accepted:**
+* Go back to the **Step 13** and select at **Step 17** **"Microsoft only"** -> **Reset the configuration**
+
 ## Lenovo
 Soultion workflows for different devices of Lenovo
 
