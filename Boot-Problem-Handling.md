@@ -58,6 +58,69 @@ _Source: https://learn.microsoft.com/en-us/windows/security/information-protecti
 :warning: **In case the Recovery Key is not accepted or you lost the Recovery Key:**
 * Go back to the **Step 13** and select at **Step 17** **"Microsoft only"** -> **Reset the configuration**
 
+## HP
+
+### All devices
+
+**Won't boot from Lernstick USB drive**
+
+1. Start students device with Windows 10 / 11
+2. Student has to login with it's user account
+3. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207077653-ae869d6c-dd57-4398-804b-20ea8e43b67c.png)
+
+4. Enter the following command:
+
+````
+manage-bde -protectors c: -get
+````
+
+5. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
+
+
+12. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
+13. Shutdown the device
+14. Continuously press the **F10** key on you HP Laptop until **Entering Setup Menu appears** left bottom corner of your screen
+15. Navigate to the **Security** Tab
+
+![hp_bios_2](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/69958787-5b2a-4a1e-9036-5362647a86ed)
+
+16. Click on the menu item **BIOS Sure Start**
+
+![hp_bios_3](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/8a4cba18-da8d-45ad-8332-2a2d6673e4c2)
+
+17. Uncheck the option **Sure Start Secure Boot Keys Protection**
+
+![hp_bios_1](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/b586216b-1e58-4da7-a058-0b775c42e066)
+
+18. Press **ESC** key
+19. Confirm changes with **Yes**
+
+![hp_bios_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/54603a86-ae9c-4d79-8f57-3f54287a6659)
+
+20. Enter 4 digit confirmation code
+21. Reboot and continuously press the **F10** key on you HP Laptop until **Entering Setup Menu appears** left bottom corner of your screen
+22. Navigate to the **Security** Tab
+23. Click on the menu item **Secure Boot Configuration**
+
+![hp_bios_3](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/8a4cba18-da8d-45ad-8332-2a2d6673e4c2)
+
+24. Check the option **Enable MS UEFI CA key**
+
+![hp_bios_6](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/0a6ff4f3-9c1d-4921-87a3-851d18a2e399)
+
+25. (If BitLocker is active): Enter BitLocker Recovery Key
+
+![grafik](https://user-images.githubusercontent.com/83334352/207058274-612264b8-bc0a-43ba-a964-f70c8c41446c.png)
+
+_Source: https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-recovery-guide-plan_
+
+:warning: **In case the Recovery Key is not accepted or you lost the Recovery Key:**
+* Go back to the **Step 24** and uncheck **Enable MS UEFI CA key**
+
 ## Lenovo
 Soultion workflows for different devices of Lenovo
 
