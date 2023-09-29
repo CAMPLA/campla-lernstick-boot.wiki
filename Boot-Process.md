@@ -21,7 +21,7 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 **PC starts now from the Lernstick**
 
-## Boot a macOS machine
+## Boot a macOS intel machine
 
 1. Power off your device
 2. Hold **Option** or **Alt** key while starting and single click on the start button
@@ -33,3 +33,9 @@ It describes typical start sequence for standard Windows and Apple devices.
 ![lernstick-start-2-macos](https://user-images.githubusercontent.com/83334352/225865577-9ebe5ece-15f8-47ff-9208-743b2b129b7d.png)
 
 **Apple device starts now from the Lernstick**
+
+## Boot a macOS M1/M2 machine
+
+### Installation
+
+### Boot from Stick
