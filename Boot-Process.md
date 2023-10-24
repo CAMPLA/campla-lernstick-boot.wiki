@@ -102,3 +102,15 @@ curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
 21. Press **Enter** to reboot your system -> macOS should start 
 
 ### Boot from Stick
+
+1. Plug the Lernstick USB drive in
+2. Shutdown your device
+3. Wait 15 seconds for the system to fully shut down
+4. Press and hold down the power button to power on the system
+   * It is important that the system be fully powered off before this step,
+     and that you press and hold down the button once, not multiple times.
+     This is required to put the machine into the right mode.
+5. Release it once you see 'Loading startup options...' or a spinner
+6. Wait for the volume list to appear
+7. Choose 'Lernstick'
+8. Now Lernstick OS should start
