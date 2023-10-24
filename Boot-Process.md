@@ -95,7 +95,7 @@ curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
 
 ![step2_3](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/47c32f5b-cd53-4a02-aff5-c57c8ada5a12)
 
-20. If everything was successful yoz should see the following screen:
+20. If everything was successful you should see the following screen:
 
 ![step2_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/9f1ee4df-f6ac-4100-8b76-dba4c6cbe896)
 
