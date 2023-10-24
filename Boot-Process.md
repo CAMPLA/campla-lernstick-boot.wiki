@@ -3,7 +3,7 @@ This page is about the Lernstick boot process.
 It describes typical start sequence for standard Windows and Apple devices.
 
 ## Boot a Windows machine
-1. Start your macOS device and login with your user
+1. Start your Windows PC and login with your user
 
 2. Plugin the USB flash drive on your USB 3.0 ports
 
@@ -37,7 +37,7 @@ It describes typical start sequence for standard Windows and Apple devices.
 ## Boot a macOS M1/M2 machine
 
 ### Installation
-1. Start your Windows PC and login with **your user**
+1. Start your macOS and login with **your user**
 2. Open the **Terminal** application
 3. Enter the following command:
 ```
