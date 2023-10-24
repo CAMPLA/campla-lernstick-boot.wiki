@@ -83,6 +83,22 @@ curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
    * If you are asked to 'Select a volume to recover',
      then choose your normal macOS volume and click Next.
      You may need to authenticate yourself with your macOS credentials.
-17. Once the 'Asahi Linux installer' screen appears, follow the prompts.
+17. Once the 'Lernstick installer' screen appears:
+
+![step2_1](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/3f74c8bb-1719-4ac2-a8f7-6e007b4744f4)
+
+18. Press enter to continue, enter **your user** password and press **Enter** -> There will be no password character prompt. This is correct!
+
+![step2_2](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/b53f585a-c7c0-4e0f-82a7-ed1899a8bb3a)
+
+19. Enter **your user** password again and press **Enter** -> There will be no password character prompt. This is correct!
+
+![step2_3](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/47c32f5b-cd53-4a02-aff5-c57c8ada5a12)
+
+20. If everything was successful yoz should see the following screen:
+
+![step2_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/9f1ee4df-f6ac-4100-8b76-dba4c6cbe896)
+
+21. Press **Enter** to reboot your system -> macOS should start 
 
 ### Boot from Stick
