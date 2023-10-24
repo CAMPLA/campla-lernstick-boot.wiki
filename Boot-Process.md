@@ -103,8 +103,8 @@ curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
 
 ### Boot from Stick
 
-1. Plug the Lernstick USB drive in
-2. Shutdown your device
+1. Shutdown your device
+2. Plug-in the Lernstick USB Stick device
 3. Wait 15 seconds for the system to fully shut down
 4. Press and hold down the power button to power on the system
    * It is important that the system be fully powered off before this step,
@@ -113,4 +113,4 @@ curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
 5. Release it once you see 'Loading startup options...' or a spinner
 6. Wait for the volume list to appear
 7. Choose 'Lernstick'
-8. Now Lernstick OS should start
+8. Lernstick OS should start
