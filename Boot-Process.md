@@ -37,11 +37,40 @@ It describes typical start sequence for standard Windows and Apple devices.
 ## Boot a macOS M1/M2 machine
 
 ### Installation
-1. Start your Windows PC and login with your user
+1. Start your Windows PC and login with **your user**
 2. Open the **Terminal** application
 3. Enter the following command:
 ```
 curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
 ```
+
+<img width="899" alt="Screenshot 2023-10-16 at 21 16 17" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/202bb6fa-dedb-492c-9e17-e2979e2d167a">
+
+4. Enter the password of **your user** and press **Enter** -> There will be no password character prompt. This is correct!
+5. In the following menu: Press enter to select the standard option **r** (Resize an existing partition to make space for a new OS)
+
+<img width="899" alt="Screenshot 2023-10-16 at 21 18 03" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/b8bd1ca3-9398-4132-a82b-b80609be1973">
+
+6. In the following menu: Enter **y** and press **Enter** to accept resizing
+
+<img width="899" alt="Screenshot 2023-10-16 at 21 19 32" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/9b7df1dc-3a6c-4be4-ac38-35d141737469">
+
+7. Wait until the resize of your partition is done
+
+<img width="899" alt="Screenshot 2023-10-16 at 21 21 28" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/d1c66763-42e1-453e-9278-831dccf405d1">
+
+8. In the following menu: Enter **f** and press **Enter** -> **Install an OS into free space**
+
+<img width="899" alt="Screenshot 2023-10-16 at 21 42 26" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/9bcad479-dd44-42f8-aed5-2efd4d91e63f">
+
+9. Enter again the password of **your user** and press **Enter** -> There will be no password character prompt. This is correct!
+
+<img width="899" alt="Screenshot 2023-10-16 at 21 45 31" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/737799e0-b290-47a7-8c74-ab90f6162d14">
+
+10. Wait util the installation is done
+
+<img width="899" alt="Screenshot 2023-10-16 at 21 50 18" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/8828b7ca-1b2e-49a9-9c5a-b5c06da02cf8">
+
+
 
 ### Boot from Stick
