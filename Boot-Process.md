@@ -71,19 +71,19 @@ curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
 
 <img width="899" alt="Screenshot 2023-10-16 at 21 50 18" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/8828b7ca-1b2e-49a9-9c5a-b5c06da02cf8">
 
-11. Wait 15 seconds for the system to fully shut down.
-12. Press and hold down the power button to power on the system.
+11. Wait **10 seconds** for the system to fully shut down
+12. Press and hold down the power button to power on the system
    * It is important that the system be fully powered off before this step,
      and that you press and hold down the button once, not multiple times.
      This is required to put the machine into the right mode.
-13. Release it once you see 'Loading startup options...' or a spinner.
-14. Wait for the volume list to appear.
-15. Choose 'Lernstick'.
-16. You will briefly see a 'macOS Recovery' dialog.
+13. Release it once you see **'Loading startup options...**' or a spinner
+14. Wait for the volume list to appear
+15. Choose **'Lernstick'**
+16. You will briefly see a 'macOS Recovery' dialog
    * If you are asked to 'Select a volume to recover',
-     then choose your normal macOS volume and click Next.
+     then choose your normal macOS volume and click Next
      You may need to authenticate yourself with your macOS credentials.
-17. Once the 'Lernstick installer' screen appears:
+17. Once the **'Lernstick installer'** screen appears:
 
 ![step2_1](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/3f74c8bb-1719-4ac2-a8f7-6e007b4744f4)
 
@@ -105,12 +105,12 @@ curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
 
 1. Shutdown your device
 2. Plug-in the Lernstick USB Stick device
-3. Wait 15 seconds for the system to fully shut down
+3. Wait **10 seconds** for the system to fully shut down
 4. Press and hold down the power button to power on the system
    * It is important that the system be fully powered off before this step,
      and that you press and hold down the button once, not multiple times.
      This is required to put the machine into the right mode.
-5. Release it once you see 'Loading startup options...' or a spinner
+5. Release it once you see **'Loading startup options...'** or a spinner
 6. Wait for the volume list to appear
-7. Choose 'Lernstick'
+7. Choose **'Lernstick'**
 8. Lernstick OS should start
