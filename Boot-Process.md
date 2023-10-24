@@ -37,5 +37,11 @@ It describes typical start sequence for standard Windows and Apple devices.
 ## Boot a macOS M1/M2 machine
 
 ### Installation
+1. Start your Windows PC and login with your user
+2. Open the **Terminal** application
+3. Enter the following command:
+```
+curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
+```
 
 ### Boot from Stick
