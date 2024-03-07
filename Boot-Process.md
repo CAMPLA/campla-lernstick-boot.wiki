@@ -36,6 +36,10 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 ## Boot a macOS M1/M2 machine
 
+### Prerequisites
+
+- Update you macOS to the latest version: **macOS Sonoma 14.3** 
+
 ### Installation
 1. Start your macOS device and login with **your user**
 2. Open the **Terminal** application
