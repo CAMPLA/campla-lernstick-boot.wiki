@@ -106,7 +106,7 @@ manage-bde -protectors c: -get
 22. Navigate to the **Security** Tab
 23. Click on the menu item **Secure Boot Configuration**
 
-![hp_bios_3](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/8a4cba18-da8d-45ad-8332-2a2d6673e4c2)
+![hp_bios_5](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/fa1f3ed1-64c7-46a1-b3c7-b81f0ab17974)
 
 24. Check the option **Enable MS UEFI CA key**
 
