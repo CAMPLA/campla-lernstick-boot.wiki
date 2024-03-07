@@ -41,7 +41,12 @@ It describes typical start sequence for standard Windows and Apple devices.
 2. Open the **Terminal** application
 3. Enter the following command:
 ```
-curl https://campla-dev.adm.ds.fhnw.ch/downloads/asahi | sh
+curl https://bit.ly/43425QF | sh
+```
+or the full link
+
+```
+curl https://releases.lernstick.ch/apple-silicon-asahiboot/bootstrap.sh | sh
 ```
 
 <img width="899" alt="Screenshot 2023-10-16 at 21 16 17" src="https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/202bb6fa-dedb-492c-9e17-e2979e2d167a">
