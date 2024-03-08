@@ -61,7 +61,8 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 ### Prerequisites
 
-- Update your macOS to the latest version: **Minimum: macOS Sonoma 14.3** 
+- Update your macOS to the latest version: **Minimum: macOS Sonoma 14.3**
+- Apple device with an Apple Silicon processor of version M1 or M2
 
 ### Installation
 1. Start your macOS device and login with **your user**
@@ -70,7 +71,7 @@ It describes typical start sequence for standard Windows and Apple devices.
 ```
 curl https://bit.ly/43425QF | sh
 ```
-or the full link
+or with the direct URL
 
 ```
 curl https://releases.lernstick.ch/apple-silicon-asahiboot/bootstrap.sh | sh
