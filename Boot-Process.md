@@ -3,6 +3,9 @@ This page is about the Lernstick boot process.
 It describes typical start sequence for standard Windows and Apple devices.
 
 ## Boot a Windows machine
+
+[Video tutorial for Windows boot](https://tube.switch.ch/videos/jeJDuy8JS6)
+
 1. Start your Windows PC and login with your user
 
 2. Plugin the USB flash drive on your USB 3.0 ports
@@ -23,6 +26,8 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 ## Boot a macOS intel machine
 
+[Video tutorial for macOS intel machine boot](https://tube.switch.ch/videos/hbljZfcvOx)
+
 1. Power off your device
 2. Hold **Option** or **Alt** key while starting and single click on the start button
 
@@ -34,7 +39,25 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 **Apple device starts now from the Lernstick**
 
-## Boot a macOS M1/M2 machine
+## Boot a macOS Apple Silicon (M1/M2) machine
+
+**Imporant: To boot from a Apple Silicon machine you need a one time installation: **
+
+[Video tutorial for Apple Silicon (M1/M2) machine boot](https://tube.switch.ch/videos/JdKSVqS58O)
+
+1. Shutdown your device
+2. Plug-in the Lernstick USB Stick device
+3. Wait **10 seconds** for the system to fully shut down
+4. Press and hold down the power button to power on the system
+   * It is important that the system be fully powered off before this step,
+     and that you press and hold down the button once, not multiple times.
+     This is required to put the machine into the right mode.
+5. Release it once you see **'Loading startup options...'** or a spinner
+6. Wait for the volume list to appear
+7. Choose **'Lernstick'**
+8. Lernstick OS should start
+
+## Installation for Apple Silicon (M1/M2) machines
 
 ### Prerequisites
 
@@ -109,17 +132,3 @@ curl https://releases.lernstick.ch/apple-silicon-asahiboot/bootstrap.sh | sh
 ![step2_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/9f1ee4df-f6ac-4100-8b76-dba4c6cbe896)
 
 21. Press **Enter** to reboot your system -> macOS should start 
-
-### Boot from Stick
-
-1. Shutdown your device
-2. Plug-in the Lernstick USB Stick device
-3. Wait **10 seconds** for the system to fully shut down
-4. Press and hold down the power button to power on the system
-   * It is important that the system be fully powered off before this step,
-     and that you press and hold down the button once, not multiple times.
-     This is required to put the machine into the right mode.
-5. Release it once you see **'Loading startup options...'** or a spinner
-6. Wait for the volume list to appear
-7. Choose **'Lernstick'**
-8. Lernstick OS should start
