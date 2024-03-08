@@ -41,7 +41,7 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 ## Boot a macOS Apple Silicon (M1/M2) machine
 
-**Imporant: To boot from a Apple Silicon machine you need a one time installation: **
+**Imporant: To boot from a Apple Silicon machine you need a one time installation: [Installation instrcutions](https://github.com/CAMPLA/campla-lernstick-boot/wiki/Boot-Process#installation-for-apple-silicon-m1m2-machines)**
 
 [Video tutorial for Apple Silicon (M1/M2) machine boot](https://tube.switch.ch/videos/JdKSVqS58O)
 
@@ -61,7 +61,7 @@ It describes typical start sequence for standard Windows and Apple devices.
 
 ### Prerequisites
 
-- Update you macOS to the latest version: **macOS Sonoma 14.3** 
+- Update your macOS to the latest version: **Minimum: macOS Sonoma 14.3** 
 
 ### Installation
 1. Start your macOS device and login with **your user**
