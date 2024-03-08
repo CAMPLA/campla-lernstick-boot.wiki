@@ -203,6 +203,3 @@ Soultion workflows for different devices of Apple
 #### Known issues
 * some Broadcom wifi-interfaces don't work yet and need further customizations (BCM4360, BCM4355 SoC, BCM4377b)
 * some integrated touchpads don't work yet and need further customizations 
-
-### Devices with M1/M2 CPUs
-Instructions will follow, when customizations for this have left the "experimental" state..
