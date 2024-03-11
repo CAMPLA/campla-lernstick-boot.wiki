@@ -133,3 +133,25 @@ curl -L https://releases.lernstick.ch/apple-silicon-asahiboot/bootstrap.sh | sh
 ![step2_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/9f1ee4df-f6ac-4100-8b76-dba4c6cbe896)
 
 21. Press **Enter** to reboot your system -> macOS should start 
+
+## Uninstallation Lernstick OS on Apple Silicon (M1/M2) machines
+
+### Prerequisites
+
+- Installation of the Lernstick OS
+- Optional but recommended: A TimeMachine backup of your device
+
+### Uninstall
+1. Start your macOS device and login with **your user**
+2. Open the **Terminal** application
+3. Enter the following commands:
+```
+curl -L https://bit.ly/3VcxzlR > remove-lernstick-os.sh
+sudo bash remove-lernstick-os.sh
+```
+or with the direct URL
+
+```
+curl -L https://releases.lernstick.ch/apple-silicon-asahiboot/remove-lernstick-os.sh > remove-lernstick-os.sh
+sudo bash remove-lernstick-os.sh
+```
