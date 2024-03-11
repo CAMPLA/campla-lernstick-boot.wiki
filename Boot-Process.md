@@ -157,8 +157,12 @@ sudo bash remove-lernstick-os.sh
 ```
 ![Uninstall_Lernstick_OS_1](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/c7d7fa9e-ee8c-43bf-8772-c17dbc6e6f3f)
 
+4. It remove the Lernstick OS Partition from your disk: Press **enter twice** to continue or **Control + C** to abort -> This will result in changes on your disk. Do any changes at your on risk.
 
 ![Uninstall_Lernstick_OS_2](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/43dc98b1-e87a-4c53-bafb-15b79f7c509b)
 
+5. Bring the free space back to your disk: Press **enter twice** to continue or **Control + C** to abort -> This will result in changes on your disk. Do any changes at your on risk.
 
 ![Uninstall_Lernstick_OS_3](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/62464ef9-419c-49d5-bc67-4a88aa4c738d)
+
+6. Lernstick OS was successfuly removed
