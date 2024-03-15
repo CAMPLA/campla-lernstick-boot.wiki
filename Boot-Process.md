@@ -69,7 +69,7 @@ It describes typical start sequence for standard Windows and Apple devices.
 2. Open the **Terminal** application
 3. Enter the following command:
 ```
-curl -L http://i.lernstick.ch | sh
+curl -L https://i.lernstick.ch | sh
 ```
 or with the direct URL
 
@@ -146,7 +146,7 @@ curl -L https://releases.lernstick.ch/apple-silicon-asahiboot/bootstrap.sh | sh
 2. Open the **Terminal** application
 3. Enter the following commands:
 ```
-curl -L http://u.lernstick.ch > remove-lernstick-os.sh
+curl -L https://u.lernstick.ch > remove-lernstick-os.sh
 sudo bash remove-lernstick-os.sh
 ```
 or with the direct URL
