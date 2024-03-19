@@ -1,10 +1,10 @@
-This is the official Lernstick boot problem soultion collection.
+This is the official Lernstick boot problem solution collection.
 
 # Devices
-The soultion collection is structured by the devices vendors
+The solution collection is structured by the devices vendors
 
 ## Microsoft
-Soultion workflows for different devices of Microsoft
+Solution workflows for different devices of Microsoft
 
 ### All devices
 
@@ -122,7 +122,7 @@ _Source: https://learn.microsoft.com/en-us/windows/security/information-protecti
 * Go back to the **Step 24** and uncheck **Enable MS UEFI CA key**
 
 ## Lenovo
-Soultion workflows for different devices of Lenovo
+Solution workflows for different devices of Lenovo
 
 ### All devices
 **Won't boot from Lernstick USB drive**
@@ -167,7 +167,7 @@ manage-bde -protectors c: -get
 ![grafik](https://user-images.githubusercontent.com/83334352/207093816-d495c39f-3410-4250-87f6-c882cefc4c42.png)
 
 ## Asus
-Soultion workflows for different devices of Asus
+Solution workflows for different devices of Asus
 
 ### All devices
 
@@ -179,9 +179,13 @@ Soultion workflows for different devices of Asus
 ![grafik](https://user-images.githubusercontent.com/83334352/207098868-b4b152bf-acc7-4b94-a468-4f3293aa82a9.png)
 
 ## Apple
-Soultion workflows for different devices of Apple
+Solution workflows for different devices of Apple
 
-### Devices with Intel CPUs and T2-Security Chip
+### Devices with Apple Silicon M1 and M2 CPUs (2021-now)
+
+Please see the instructions on wiki page [Boot-Process](../Boot-Process#boot-a-macos-apple-silicon-m1m2-machine)
+
+### Devices with Intel CPUs and T2-Security Chip (2018-2020)
 #### Preparation
 1. Boot into "recovery mode" by pressing and holding keys <kbd>cmd ⌘</kbd> + <kbd>r</kbd> at the startup sound.
 2. Select startup security tool
@@ -201,5 +205,5 @@ Soultion workflows for different devices of Apple
 * repeat the first two steps
 
 #### Known issues
-* some Broadcom wifi-interfaces don't work yet and need further customizations (BCM4360, BCM4355 SoC, BCM4377b)
+* some Broadcom wifi-interfaces don't work yet and need further customizations or [separate firmware-blobs](https://github.com/AdityaGarg8/Apple-Firmware/) (BCM4355 SoC, BCM4377b, ...)
 * some integrated touchpads don't work yet and need further customizations 
