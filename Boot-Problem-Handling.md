@@ -170,6 +170,9 @@ manage-bde -protectors c: -get
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207093816-d495c39f-3410-4250-87f6-c882cefc4c42.png)
 
+
+**Revovery key are stored online too, if the device is linked with a Miscroft account:** https://account.microsoft.com/devices/recoverykey
+
 ## Asus
 Solution workflows for different devices of Asus
 
