@@ -58,6 +58,8 @@ _Source: https://learn.microsoft.com/en-us/windows/security/information-protecti
 :warning: **In case the Recovery Key is not accepted or you lost the Recovery Key:**
 * Go back to the **Step 13** and select at **Step 17** **"Microsoft only"** -> **Reset the configuration**
 
+**Revovery key are stored online too, if the device is linked with a Miscroft account:** https://account.microsoft.com/devices/recoverykey
+
 ## HP
 
 ### All devices
@@ -120,6 +122,8 @@ _Source: https://learn.microsoft.com/en-us/windows/security/information-protecti
 
 :warning: **In case the Recovery Key is not accepted or you lost the Recovery Key:**
 * Go back to the **Step 24** and uncheck **Enable MS UEFI CA key**
+
+**Revovery key are stored online too, if the device is linked with a Miscroft account:** https://account.microsoft.com/devices/recoverykey
 
 ## Lenovo
 Solution workflows for different devices of Lenovo
