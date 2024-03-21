@@ -103,7 +103,7 @@ manage-bde -protectors c: -get
 
 ![hp_bios_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/54603a86-ae9c-4d79-8f57-3f54287a6659)
 
-20. Enter 4 digit confirmation code that is displayed on the screen.
+20. After a short reboot: Enter 4 digit confirmation code that is displayed on the screen.
 
 ![thumbnail_IMG_3868](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/4723846f-1fb1-46a2-ba32-9ee1b5f8d4c0)
 
