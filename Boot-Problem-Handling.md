@@ -103,7 +103,10 @@ manage-bde -protectors c: -get
 
 ![hp_bios_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/54603a86-ae9c-4d79-8f57-3f54287a6659)
 
-20. Enter 4 digit confirmation code
+20. Enter 4 digit confirmation code that is displayed on the screen.
+
+![thumbnail_IMG_3868](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/4723846f-1fb1-46a2-ba32-9ee1b5f8d4c0)
+
 21. Reboot and continuously press the **F10** key on you HP Laptop until **Entering Setup Menu appears** left bottom corner of your screen
 22. Navigate to the **Security** Tab
 23. Click on the menu item **Secure Boot Configuration**
