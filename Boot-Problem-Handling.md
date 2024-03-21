@@ -190,7 +190,7 @@ Solution workflows for different devices of Apple
 
 ### Devices with Apple Silicon M1 and M2 CPUs (2021-now)
 
-Please see the instructions on wiki page [Boot-Process](../Boot-Process#boot-a-macos-apple-silicon-m1m2-machine)
+Please see the instructions on wiki page [Boot-Process](https://github.com/CAMPLA/campla-lernstick-boot/wiki/Boot-Process)
 
 ### Devices with Intel CPUs and T2-Security Chip (2018-2020)
 #### Preparation
