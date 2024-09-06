@@ -22,6 +22,11 @@ You can check that there are no longer any local snapshots by opening a terminal
 tmutil listlocalsnapshots /
 ```
 
+If there are still snapshots listed they can be removed with:
+```
+sudo tmutil deletelocalsnapshots /
+```
+
 If that does not solve the issue, there might be an issue with the Mac disk. The Disk Utility includes the First Aid tool that likely fixes the issue. Instructions on how to use use can be found here: [How to repair a Mac disk with Disk Utility](https://support.apple.com/en-us/102611).
 
 # Lernstick built-in Updater
