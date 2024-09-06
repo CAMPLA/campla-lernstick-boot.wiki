@@ -10,9 +10,11 @@ Warning: The selected partition has a large amount of overhead space.
 This prevents you from resizing the partition to a smaller size, even
 though macOS reports that space as free.
 ```
+First make sure that there is currently no pending macOS update. Instructions on how to update macOS can be found here: [Update macOS on Mac](https://support.apple.com/en-us/108382)
 
-This is is likely due to having local Time Machine snapshots enabled. 
-Instructions on how to disable them can be found here: [About Time Machine local snapshots](https://support.apple.com/en-us/102154) 
+The likely cause is that local Time Machine snapshots are enabled and taking up all the free space. 
+Instructions on how to disable them can be found here: [About Time Machine local snapshots](https://support.apple.com/en-us/102154)
+After installation, they can be enabled again.
 
 You can check that there are no longer any local snapshots by opening a terminal and entering:
 ```
@@ -23,4 +25,10 @@ If that does not solve the issue, there might be an issue with the Mac disk. The
 
 # Lernstick built-in Updater
 
-When booting a Lernstick with an incompatible local Installation, we run an automatic Updater that corrects the version. When this happens a message `System needed updates. Shutting down...` appears. You can use the Lernstick normally again, when booting again the stick.  
+When booting a Lernstick with an incompatible local Installation, we run an automatic Updater that corrects the version. 
+When this happens the following message appears and the system shuts down:
+```
+System needed updates. Shutting down...
+```
+
+You can use the Lernstick normally again, when booting again the stick.  
