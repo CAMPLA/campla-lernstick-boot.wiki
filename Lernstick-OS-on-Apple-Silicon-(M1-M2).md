@@ -22,7 +22,7 @@ You can check that there are no longer any local snapshots by opening a terminal
 tmutil listlocalsnapshots /
 ```
 
-If there are still snapshots listed they can be removed with:
+If there are still snapshots listed they can be removed with: **Note that removes all local snapshots of the main disk**
 ```
 sudo tmutil deletelocalsnapshots /
 ```
