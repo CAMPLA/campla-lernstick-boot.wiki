@@ -46,6 +46,7 @@ See Wiki-Page [Boot Problem-Handling](../Boot-Problem-Handling) for help on trou
 
 [Video tutorial for Apple Silicon (M1/M2) machine boot (in German)](https://tube.switch.ch/videos/JdKSVqS58O)
 
+0. **Make sure the Lernstick is plugged directly into the device (not connected via a adapter or similar)**
 1. Shutdown your device
 2. Plug-in the Lernstick USB Stick device
 3. Wait **10 seconds** for the system to fully shut down
