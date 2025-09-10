@@ -56,6 +56,7 @@ _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 _Source: https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-recovery-guide-plan_
 
 :warning: **In case the Recovery Key is not accepted or you lost the Recovery Key:**
+* Click "Esc" and try to enter the BitLocker key again (if a new input mask appears). It was observed in some rare cases that only after clicking "Esc" and entering the correct key the problem could be solved
 * Go back to the **Step 13** and select at **Step 17** **"Microsoft only"** -> **Reset the configuration**
 
 **Revovery key are stored online too, if the device is linked with a Miscroft account:** https://account.microsoft.com/devices/recoverykey
