@@ -273,3 +273,15 @@ After adding new PIN, restart the machine to verify everything works fine. If is
 Once you provided full control to yourself, you should check the status of issue. It should be resolved by now.
 
 
+#### Fix 2:
+
+This problem might also occur, if Access Control Lists (ACLs) on Ngc folder are corrupted. Thus you must reset ACLs for Ngc folder to make PIN working again.
+
+Right click on Start Button and select Command Prompt (Admin). In the Command Prompt window, type following command (replace C: with your system root drive) and press Enter.
+
+icacls C:\Windows\ServiceProfiles\LocalService\AppData\Local\Microsoft\Ngc /T /Q /C /RESET
+
+<img width="644" height="206" alt="image" src="https://github.com/user-attachments/assets/dcae75bd-d40b-4d3e-889c-5b819ff906e4" />
+
+Close Command Prompt. You might need to add a new PIN now and it should work as expected.
+
