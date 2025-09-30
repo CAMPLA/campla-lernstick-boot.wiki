@@ -278,6 +278,7 @@ _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 7. Now enter SYSTEM as object name and click Check Names. Then click OK. Then back to above shown window, check Full control under Basic permissions. Click OK.
 
 <img width="462" height="254" alt="image" src="https://github.com/user-attachments/assets/6a5c5a6b-1341-450e-aeef-cb3a09ea93f2" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 Once you provided full control to yourself, you should check the status of issue. It should be resolved by now.
