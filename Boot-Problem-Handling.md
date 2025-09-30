@@ -229,16 +229,19 @@ If your PIN, password, and face recognition do not work anymore to log in to to 
 4 Navigate to PC Settings -> Accounts -> Sign-in options. Click on I forgot my PIN link.
 
 <img width="551" height="384" alt="image" src="https://github.com/user-attachments/assets/56f91270-13fd-4daa-999e-cfc75e6dec66" />
+
 _Source: https://www.kapilarya.com/something-went-wrong-try-again-later-pin-windows-10_
 
 5 Next, click on the Continue button in the Are you sure you forgot your PIN? screen.
 
 <img width="549" height="266" alt="image" src="https://github.com/user-attachments/assets/21375006-7cda-4a5c-9916-fd5e9174c4f9" />
+
 _Source: https://www.kapilarya.com/something-went-wrong-try-again-later-pin-windows-10_
 
 6 You can now add a new PIN and click OK.
 
 <img width="552" height="363" alt="image" src="https://github.com/user-attachments/assets/2f795f61-6466-401e-9ec0-e32ba6d7f05e" />
+
 _Source: https://www.kapilarya.com/something-went-wrong-try-again-later-pin-windows-10_
 
 After adding new PIN, restart the machine to verify everything works fine. If issue still persists, and you can’t change or add new PIN as well continue with Fix 1 and/or 2.
@@ -248,31 +251,37 @@ After adding new PIN, restart the machine to verify everything works fine. If is
 1. Press Windows + E to open File Explorer and click View > Show/hide and check Hidden items. Assuming Windows is installed on C: drive, navigate to C:\Windows\ServiceProfiles\LocalService\AppData\Local\Microsoft folder. Then right click on Ngc folder and select Properties.
 
 <img width="584" height="559" alt="image" src="https://github.com/user-attachments/assets/f2248141-dcda-4eb2-bb8b-90c67db47e0a" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 2. On property sheet, switch to Security tab, click Advanced.
 
 <img width="365" height="478" alt="image" src="https://github.com/user-attachments/assets/d0ff9a77-8530-4692-a406-a06a0dc2f198" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 3. Moving on, click on Change link against Owner under Advanced Security Settings for Ngc window. Take the ownership of Ngc folder
 
 <img width="598" height="402" alt="image" src="https://github.com/user-attachments/assets/b639006f-e645-4314-ac91-1e21c8e3af1d" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 4. After taking ownership, you must check Replace owner on subcontainers and objects and Replace all child object permission entries with inheritable permission entries from this object. Now click Change permissions.
 
 <img width="602" height="406" alt="image" src="https://github.com/user-attachments/assets/cee639c3-979b-417b-9fb0-3548cb45cfcd" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 5. Then click Add button.
 
 <img width="598" height="405" alt="image" src="https://github.com/user-attachments/assets/d22f38c4-2b48-4e05-99cf-c045c63100b1" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 6. Next, in the Permission entry for Ngc, click Select a principal.
 
 <img width="600" height="386" alt="image" src="https://github.com/user-attachments/assets/cf72803b-6fb8-482f-b776-ccebec56afee" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 7. Now enter SYSTEM as object name and click Check Names. Then click OK. Then back to above shown window, check Full control under Basic permissions. Click OK.
@@ -295,6 +304,7 @@ icacls C:\Windows\ServiceProfiles\LocalService\AppData\Local\Microsoft\Ngc /T /Q
 ````
 
 <img width="644" height="206" alt="image" src="https://github.com/user-attachments/assets/dcae75bd-d40b-4d3e-889c-5b819ff906e4" />
+
 _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 Close Command Prompt. You might need to add a new PIN now and it should work as expected.
