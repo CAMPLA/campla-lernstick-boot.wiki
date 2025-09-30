@@ -218,3 +218,8 @@ Please see the instructions on wiki page [Boot-Process](https://github.com/CAMPL
 #### Known issues
 * some Broadcom wifi-interfaces don't work yet and need further customizations or [separate firmware-blobs](https://github.com/AdityaGarg8/Apple-Firmware/) (BCM4355 SoC, BCM4377b, ...)
 * some integrated touchpads don't work yet and need further customizations 
+
+# Login not possible after booting Windows again
+If your PIN, password, and face recognition do not work anymore to log in to to your system after you made changes to the UEFI settings try to solve the problem with the instructions below. You also might get a message like "Your PIN is no longer available due to a change in the security setting on this device. You can setup your PIN again by going to Settings > Account > Sign-in options" 
+
+
