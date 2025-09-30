@@ -222,6 +222,18 @@ Please see the instructions on wiki page [Boot-Process](https://github.com/CAMPL
 # Failed login after booting Windows again
 If your PIN, password, and face recognition do not work anymore to log in to to your system after you made changes to the UEFI settings try to solve the problem with the instructions below. You also might get a message like "Your PIN is no longer available due to a change in the security setting on this device. You can setup your PIN again by going to Settings > Account > Sign-in options" 
 
+1. First, use password sign-in option on the login screen to get into your account.
+2. Then try to change your PIN from Settings app > Accounts > Sign-in options.
+3. If you receive “Something went wrong. Try again later” message while changing PIN, follow the steps 3.1 - 3.3
+3.1 Navigate to PC Settings -> Accounts -> Sign-in options. Click on I forgot my PIN link.
+<img width="551" height="384" alt="image" src="https://github.com/user-attachments/assets/56f91270-13fd-4daa-999e-cfc75e6dec66" />
+3.2 Next, click on the Continue button in the Are you sure you forgot your PIN? screen.
+<img width="549" height="266" alt="image" src="https://github.com/user-attachments/assets/21375006-7cda-4a5c-9916-fd5e9174c4f9" />
+3.3 You can now add a new PIN and click OK.
+<img width="552" height="363" alt="image" src="https://github.com/user-attachments/assets/2f795f61-6466-401e-9ec0-e32ba6d7f05e" />
+After adding new PIN, restart the machine to verify everything works fine. If issue still persists, and you can’t change or add new PIN as well continue with step 4.
+4. 
+
 
 
 
