@@ -279,7 +279,9 @@ This problem might also occur, if Access Control Lists (ACLs) on Ngc folder are 
 
 Right click on Start Button and select Command Prompt (Admin). In the Command Prompt window, type following command (replace C: with your system root drive) and press Enter.
 
+````
 icacls C:\Windows\ServiceProfiles\LocalService\AppData\Local\Microsoft\Ngc /T /Q /C /RESET
+````
 
 <img width="644" height="206" alt="image" src="https://github.com/user-attachments/assets/dcae75bd-d40b-4d3e-889c-5b819ff906e4" />
 
