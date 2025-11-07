@@ -11,45 +11,39 @@ Solution workflows for different devices of Microsoft
 **Won't boot from Lernstick USB drive**
 
 1. Start students device with Windows 10 / 11
-2. Student has to login with it's user account
-3. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
+2. Plugin the USB flash drive on your USB 3.0 ports
+3. Windows 10: A Explorer window like the one bellow pops up: Double click on **bitlocker-keys.bat**
 
-![grafik](https://user-images.githubusercontent.com/83334352/207077653-ae869d6c-dd57-4398-804b-20ea8e43b67c.png)
+<img width="804" height="581" alt="grafik" src="https://github.com/user-attachments/assets/3419b38c-c6bf-4dc7-ae73-00af5fc1858a" />
 
-4. Enter the following command:
-
-````
-manage-bde -protectors c: -get
-````
-
-5. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
+4. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
 
 
-12. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
-13. Shutdown the device
-14. Press and hold the **Volume Up (F6) key** on your Surface, then **press and release the Power Key** next to the Del key.
-15. When you see the Surface logo appear, release the Volume Up button. The Surface UEFI screen will appear in a few seconds.
-16. Select page **"Security"**, click in section **"Secure Boot"** the button **"Change configuration"**
+5. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
+6. Shutdown the device
+7. Press and hold the **Volume Up (F6) key** on your Surface, then **press and release the Power Key** next to the Del key.
+8. When you see the Surface logo appear, release the Volume Up button. The Surface UEFI screen will appear in a few seconds.
+9. Select page **"Security"**, click in section **"Secure Boot"** the button **"Change configuration"**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207056067-37a84df0-9efc-4e24-9833-a32c949aa05c.png)
 
 Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings
 
-17. Select option **"Microsoft & 3rd-party CA"** and accept with **"OK"**
+10. Select option **"Microsoft & 3rd-party CA"** and accept with **"OK"**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207056923-03781bfe-9b5e-453b-aa77-3e2e04d14cf7.png)
 
 _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 
-18. Go to **"Exit"** page and restart device
+11. Go to **"Exit"** page and restart device
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207057844-cc408286-b0a9-49a4-a98c-9341fb5a6071.png)
 
 _Source: https://learn.microsoft.com/en-gb/surface/manage-surface-uefi-settings_
 
-19. (If BitLocker is active): Enter BitLocker Recovery Key
+12. (If BitLocker is active): Enter BitLocker Recovery Key
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207058274-612264b8-bc0a-43ba-a964-f70c8c41446c.png)
 
