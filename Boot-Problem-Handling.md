@@ -62,57 +62,52 @@ _Source: https://learn.microsoft.com/en-us/windows/security/information-protecti
 **Won't boot from Lernstick USB drive**
 
 1. Start students device with Windows 10 / 11
-2. Student has to login with it's user account
-3. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
+2. Plugin the USB flash drive on your USB 3.0 ports
+3. Windows 10: A Explorer window like the one bellow pops up: Double click on **bitlocker-keys.bat**
 
-![grafik](https://user-images.githubusercontent.com/83334352/207077653-ae869d6c-dd57-4398-804b-20ea8e43b67c.png)
-
-4. Enter the following command:
-
-````
-manage-bde -protectors c: -get
+<img width="804" height="581" alt="grafik" src="https://github.com/user-attachments/assets/3419b38c-c6bf-4dc7-ae73-00af5fc1858a" />
 ````
 
-5. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
+4. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
 
 
-12. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
-13. Shutdown the device
-14. Continuously press the **F10** key on you HP Laptop until **Entering Setup Menu appears** left bottom corner of your screen
-15. Navigate to the **Security** Tab
+5. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
+6. Shutdown the device
+7. Continuously press the **F10** key on you HP Laptop until **Entering Setup Menu appears** left bottom corner of your screen
+8. Navigate to the **Security** Tab
 
 ![hp_bios_2](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/69958787-5b2a-4a1e-9036-5362647a86ed)
 
-16. Click on the menu item **BIOS Sure Start**
+9. Click on the menu item **BIOS Sure Start**
 
 ![hp_bios_3](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/8a4cba18-da8d-45ad-8332-2a2d6673e4c2)
 
-17. Uncheck the option **Sure Start Secure Boot Keys Protection**
+10. Uncheck the option **Sure Start Secure Boot Keys Protection**
 
 ![hp_bios_1](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/b586216b-1e58-4da7-a058-0b775c42e066)
 
-18. Press **ESC** key
-19. Confirm changes with **Yes**
+11. Press **ESC** key
+12. Confirm changes with **Yes**
 
 ![hp_bios_4](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/54603a86-ae9c-4d79-8f57-3f54287a6659)
 
-20. After a short reboot: Enter 4 digit confirmation code that is displayed on the screen.
+13. After a short reboot: Enter 4 digit confirmation code that is displayed on the screen.
 
 ![thumbnail_IMG_3868](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/4723846f-1fb1-46a2-ba32-9ee1b5f8d4c0)
 
-21. Reboot and continuously press the **F10** key on you HP Laptop until **Entering Setup Menu appears** left bottom corner of your screen
-22. Navigate to the **Security** Tab
-23. Click on the menu item **Secure Boot Configuration**
+14. Reboot and continuously press the **F10** key on you HP Laptop until **Entering Setup Menu appears** left bottom corner of your screen
+15. Navigate to the **Security** Tab
+16. Click on the menu item **Secure Boot Configuration**
 
 ![hp_bios_5](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/fa1f3ed1-64c7-46a1-b3c7-b81f0ab17974)
 
-24. Check the option **Enable MS UEFI CA key**
+17. Check the option **Enable MS UEFI CA key**
 
 ![hp_bios_6](https://github.com/CAMPLA/campla-lernstick-boot/assets/83334352/0a6ff4f3-9c1d-4921-87a3-851d18a2e399)
 
-25. (If BitLocker is active): Enter BitLocker Recovery Key
+18. (If BitLocker is active): Enter BitLocker Recovery Key
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207058274-612264b8-bc0a-43ba-a964-f70c8c41446c.png)
 
