@@ -125,32 +125,26 @@ Solution workflows for different devices of Lenovo
 **Won't boot from Lernstick USB drive**
 
 1. Start students device with Windows 10 / 11
-2. Student has to login with it's user account
-3. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
+2. Plugin the USB flash drive on your USB 3.0 ports
+3. Windows 10: A Explorer window like the one bellow pops up: Double click on **bitlocker-keys.bat**
 
-![grafik](https://user-images.githubusercontent.com/83334352/207077653-ae869d6c-dd57-4398-804b-20ea8e43b67c.png)
+<img width="804" height="581" alt="grafik" src="https://github.com/user-attachments/assets/3419b38c-c6bf-4dc7-ae73-00af5fc1858a" />
 
-4. Enter the following command:
-
-````
-manage-bde -protectors c: -get
-````
-
-5. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
+4. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
 
 
-12. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
-13. Shutdown the device
-14. Start and enter BIOS:
+5. **IMPORTANT:** Save the Recovery Key after the following changes you will need it to unlock students data again
+6. Shutdown the device
+7. Start and enter BIOS:
 * Model ThinkPad/ThinkCentre/ThinkStation: Press start button -> Repeatedly tab the **F1** key when the Lenovo logo appears
 * Model IdeaPad: Press start button -> Immediately and repeatedly press **F2** or **Fn + F2** key(s)
 * Model Yoga-Serie / G-Serie: Press NOVO-Button
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207088582-0b21f9ea-b04c-4ea6-9a2f-10e5db5dcf99.png)
 
-15. Configure BIOS / UEFI
+8. Configure BIOS / UEFI
 * Newer Model ThinkPad/ThinkCentre/ThinkStation: Go to page **"Security"**, enable **"Allow Microsoft 3rd party UEFI CA"**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207090157-c0475874-8e64-4b2c-b60a-30312fcca416.png)
