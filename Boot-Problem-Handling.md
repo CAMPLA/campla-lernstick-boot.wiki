@@ -309,3 +309,18 @@ _Source: https://www.kapilarya.com/fix-pin-not-working-in-windows-10_
 
 Close Command Prompt. You might need to add a new PIN now and it should work as expected.
 
+# Get Bitlocker Key by Command line
+
+1. Open command line as administrator: Klick on Windows Icon, Enter **"cmd"** in the search field, **Right-Click on Command Line**, Select **"Als Administrator ausführen"**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207077653-ae869d6c-dd57-4398-804b-20ea8e43b67c.png)
+
+2. Enter the following command:
+
+````
+manage-bde -protectors c: -get
+````
+
+3. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
+
+![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
