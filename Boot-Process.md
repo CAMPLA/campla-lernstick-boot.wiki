@@ -13,7 +13,7 @@ See Wiki-Page [Boot Problem-Handling](../Boot-Problem-Handling) for help on trou
 
 3. Windows 10: A Explorer window like the one bellow pops up: **Double click on start.bat**
 
-![lernstick-start-win10](https://user-images.githubusercontent.com/83334352/225841638-eb3bf7dd-5706-4963-af1f-35eb4d9a95cc.png)
+<img width="803" height="532" alt="grafik" src="https://github.com/user-attachments/assets/5be7e77f-f67a-4b45-92ff-b4bfd7f90c26" />
 
 4. The device will now restart and jumps into the Boot Manager menu: **Click on 'Ein Gerät verwenden'**
 
