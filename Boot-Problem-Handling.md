@@ -307,3 +307,16 @@ manage-bde -protectors c: -get
 3. Check if BitLocker is active. If BitLocker is active: **SAVE RECOVERY KEY -> Make a photo of the Recovery Key -> You need it later**
 
 ![grafik](https://user-images.githubusercontent.com/83334352/207071991-cdd02be1-66d5-49fc-ac85-4b1b7369cb03.png)
+
+# Linpus lite (USB)
+
+In some cases – predominantly on Lenovo, Acer, and Asus devices – a boot option called “Linpus lite (USB)” may appear.
+This does not indicate that Linpus Lite is installed.
+Instead, some devices contain a predefined boot label in their UEFI firmware, and they use this label for the generic fallback bootloader (/EFI/BOOT/BOOTX64.EFI).
+Whenever a USB stick provides this fallback loader, the firmware displays it under the name “Linpus lite (USB)”.
+
+In case this occurs, proceed as follows:
+
+<img width="713" height="475" alt="image" src="https://github.com/user-attachments/assets/b6eefe43-9194-4e14-a2de-0e40aeb672a2" />
+
+
