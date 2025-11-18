@@ -317,6 +317,24 @@ Whenever a USB stick provides this fallback loader, the firmware displays it und
 
 In case this occurs, proceed as follows:
 
+1. Option (Best option)
+
+As shown in the picture there is "Linpus lite" and "EFI USB Device". Choose "Linpus lite" in order to boot directly from the USB stick.
+
 <img width="713" height="475" alt="image" src="https://github.com/user-attachments/assets/b6eefe43-9194-4e14-a2de-0e40aeb672a2" />
+
+2. Option
+
+In case "EFI USB Device" was clicked either because "Linpus lite" did not work or because it seemed intuitively the correct option you likely encounter the following message:
+
+<img width="1021" height="122" alt="image" src="https://github.com/user-attachments/assets/72d8fd5e-0483-4f2c-8af0-3486fa4a1685" />
+
+In this case click "OK", which leads to the follwoing menu:
+
+<img width="1094" height="252" alt="image" src="https://github.com/user-attachments/assets/caad53a4-3bae-4c4b-b04d-7e195c1f706e" />
+
+Use the arrow keys to move between the options and select "Linpus lite (USB) and press Enter. Thereafter the device will boot from the USB stick.
+
+
 
 
