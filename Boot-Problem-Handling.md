@@ -323,6 +323,7 @@ As shown in the picture there is "Linpus lite" and "EFI USB Device". Choose "Lin
 
 <img width="713" height="475" alt="image" src="https://github.com/user-attachments/assets/b6eefe43-9194-4e14-a2de-0e40aeb672a2" />
 
+
 2. Option
 
 In case "EFI USB Device" was clicked either because "Linpus lite" did not work or because it seemed intuitively the correct option you likely encounter the following message:
