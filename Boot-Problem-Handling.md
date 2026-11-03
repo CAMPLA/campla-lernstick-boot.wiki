@@ -179,6 +179,18 @@ Solution workflows for different devices of Apple
 
 Please see the instructions on wiki page [Boot-Process](https://github.com/CAMPLA/campla-lernstick-boot/wiki/Boot-Process)
 
+#### After upgrade to macOS 27 Golden Gate, existing Lernstick installation is invisible in startup menu
+
+<img width="780" height="468" alt="macOS27-options" src="https://github.com/user-attachments/assets/e69ae551-1f37-4f69-a907-05a37cc23e50" />
+
+1. Start the Lernstick installer, and choose **Fix macOS 27 boot picker compatibility** by typing **7** and **Enter**:
+
+<img width="798" height="295" alt="macOS27-fix" src="https://github.com/user-attachments/assets/a9b59322-16e2-446d-9acb-a00b17a544d5" />
+
+2. Quit the program by typing **q** and **Enter**. Lernstick will be visible in the boot option menu again.
+
+<img width="784" height="317" alt="macOS27-ready" src="https://github.com/user-attachments/assets/66ce6259-31fb-4c5a-a6cc-4d94dd8a370c" />
+
 ### Devices with Intel CPUs and T2-Security Chip (2018-2020)
 #### Preparation
 1. Boot into "recovery mode" by pressing and holding keys <kbd>cmd ⌘</kbd> + <kbd>r</kbd> at the startup sound.
