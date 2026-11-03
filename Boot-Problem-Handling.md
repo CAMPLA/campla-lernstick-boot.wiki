@@ -177,13 +177,13 @@ Solution workflows for different devices of Apple
 
 ### Devices with Apple Silicon M1 and M2 CPUs (2021-now)
 
-Please see the instructions on wiki page [Boot-Process](https://github.com/CAMPLA/campla-lernstick-boot/wiki/Boot-Process)
+For setup instructions please see the wiki page [Boot-Process](https://github.com/CAMPLA/campla-lernstick-boot/wiki/Boot-Process#installation-for-apple-silicon-m1m2-machines)
 
-#### After upgrade to macOS 27 Golden Gate, existing Lernstick installation is invisible in startup menu
+#### Lernstick installation invisible after upgrade to macOS 27 Golden Gate
 
 <img width="780" height="468" alt="macOS27-options" src="https://github.com/user-attachments/assets/e69ae551-1f37-4f69-a907-05a37cc23e50" />
 
-1. Start the Lernstick installer, and choose **Fix macOS 27 boot picker compatibility** by typing **7** and **Enter**:
+1. Start the Lernstick installer, choose **Fix macOS 27 boot picker compatibility** by typing **7** and **Enter**:
 
 <img width="798" height="295" alt="macOS27-fix" src="https://github.com/user-attachments/assets/a9b59322-16e2-446d-9acb-a00b17a544d5" />
 
