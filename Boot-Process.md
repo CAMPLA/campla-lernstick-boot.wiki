@@ -1,5 +1,5 @@
 # Boot Process
-This page describes the Lernstick boot sequence for typical Windows and Apple ([Intel](#boot-a-macos-intel-machine) or [Apple Silicon](#boot-a-macos-apple-silicon-m1m2-machine)) devices and shows the needed steps to [prepare Mac-computers with M1 or M2 Processors](#installation-for-apple-silicon-m1m2-machines).
+This page describes the Lernstick boot sequence for typical Windows and Apple ([Intel](#boot-a-macos-intel-machine) or [Apple Silicon](#boot-a-macos-apple-silicon-m1m2-machine)) devices and shows the needed steps to [prepare Mac-computers with M1, M2, or M3 Processors](#installation-for-apple-silicon-m1m2-machines).
 
 See Wiki-Page [Boot Problem-Handling](../Boot-Problem-Handling) for help on troubleshooting booting issues by making required settings on PC or other-generation Apple Devices.
 
@@ -40,11 +40,11 @@ See Wiki-Page [Boot Problem-Handling](../Boot-Problem-Handling) for help on trou
 
 **Apple device starts now from the Lernstick**
 
-## Boot a macOS Apple Silicon (M1/M2) machine
+## Boot a macOS Apple Silicon (M1/M2/M3) machine
 
 **Important: To boot from an Apple Silicon system you need an one-time-installation: [see installation instructions below](#installation-for-apple-silicon-m1m2-machines)**
 
-[Video tutorial for Apple Silicon (M1/M2) machine boot (in German)](https://tube.switch.ch/videos/JdKSVqS58O)
+[Video tutorial for Apple Silicon (M1/M2/M3) machine boot (in German)](https://tube.switch.ch/videos/JdKSVqS58O)
 
 0. **Make sure the Lernstick is plugged directly into the device (not connected via a adapter or similar)**
 1. Shutdown your device
@@ -59,12 +59,12 @@ See Wiki-Page [Boot Problem-Handling](../Boot-Problem-Handling) for help on trou
 7. Choose **'Lernstick'**
 8. Lernstick OS should start
 
-## Installation for Apple Silicon (M1/M2) machines
+## Installation for Apple Silicon (M1/M2/M3) machines
 
 ### Prerequisites
 
 - Update your macOS to the latest version: **Minimum: macOS Sonoma 14.3**
-- Apple device with an Apple Silicon processor of **generation M1 or M2**
+- Apple device with an Apple Silicon processor of **generation M1, M2, or M3**
 - 3GB will be used, installer only proceeds if **free-space > 37GB** 
 - On shared computers, log out all other users (or reboot)
 - Your personal user account has administrative permissions
@@ -139,7 +139,7 @@ curl -L https://releases.lernstick.ch/apple-silicon-asahiboot/bootstrap.sh | sh
 
 21. Press **Enter** to reboot your system -> macOS should start 
 
-## Uninstallation Lernstick OS on Apple Silicon (M1/M2) machines
+## Uninstallation Lernstick OS on Apple Silicon (M1/M2/M3) machines
 
 ### Prerequisites
 
